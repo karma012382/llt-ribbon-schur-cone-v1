@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this work using the metadata below."
+title: "Ribbon Schur positivity of unicellular LLT polynomials through degree eight"
+type: software
+version: "1.0.0"
+date-released: 2026-12-27
+license: MIT
+authors:
+  - family-names: Kim
+    given-names: Kangsu
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+    affiliation: "KΛRMA Research"
+    email: "KARMA082@proton.me"
+abstract: >-
+  We determine which unit interval graphs on at most eight vertices have a unicellular LLT polynomial that is a nonnegative combination of ribbon Schur functions at every power of q. Of the 2,055 naturally ordered graphs, 1,266 pass and 789 fail. The smallest failures have five vertices. One of them is the chain K₂∨K₃∨K₂ of cliques glued at single vertices. Michael Kim's smallest example is the six-vertex chain K₂∨K₄∨K₂ (arXiv:2612.40046, §3). Exactly 1,250 graphs avoid the five minimal failures, and these are the disjoint unions of graphs that pass by a theorem of Victor Wang (arXiv:2504.08187); 16 others pass as well. We also prove that K_{p+1}∨K_{2k+1}∨K_{s+1} fails for all p, k, s ≥ 1. The computer-assisted proof also gives the number of facets of the cone spanned by the ribbon Schur functions: 134 in degree 7 and 50,173 in degree 8. The counts 6, 9 and 34 in degrees 4 to 6 follow from work of Billera, Thomas and van Willigenburg (arXiv:math/0405434v3, §6). The facet lists also confirm, for all degrees up to 8, the conjecture of Billera, Thomas and van Willigenburg that distinct ribbon Schur functions give distinct facets of the cone of F-positive symmetric functions, those with nonnegative coefficients in Gessel's fundamental quasisymmetric functions (arXiv:math/0405434v3, Conjecture 6.1).
