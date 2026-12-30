@@ -2,7 +2,7 @@
 
 Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
 
-27 December 2026
+Version 1.0.1, 30 December 2026
 
 ## Abstract
 
@@ -123,7 +123,7 @@ The numbers of pairs of a facet and one of its ridges are 6, 26, 64, 524, 4,090 
 
 ## Reproduction and scope
 
-Run `python verify.py` for the finite proof and `python verify.py --force-fail` to test three errors. The program replaces a separating normal, withholds tight normals for one ribbon and omits a graph from the Wang comparison. The program also tests Theorem 2 on $1\le p,s,k\le12$. Its universal conclusion follows from Section 2. We make no classification claim beyond degree eight. Theorem 1 is an exact integer computation and Theorem 2 a written proof. No Lean formalization is included.
+Run `python verify.py` for the finite proof and `python verify.py --force-fail` to test three errors. The program replaces a separating normal, withholds tight normals for one ribbon and omits a graph from the Wang comparison. The program also tests Theorem 2 on $1\le p,s,k\le12$. Its universal conclusion follows from Section 2. Theorem 1 is an exact integer computation through degree eight, and Theorem 2 is a written proof.
 
 ## References
 

@@ -25,7 +25,7 @@ The Conjecture 6.1 lines give the number of extreme rays and the rank of the nor
 
 Theorem 1 is an exact integer computation and Theorem 2 a written proof. The program also checks 1,728 triples of positive parameters.
 
-Read MANUSCRIPT.pdf or MANUSCRIPT.md for the proofs. The TeX source uses Times New Roman and Arial. To rebuild in a separate directory, set SOURCE_DATE_EPOCH=1798329600 and run Tectonic 0.17.0 on MANUSCRIPT.tex. SHA256SUMS.txt covers the seven other files. CITATION.cff supplies citation details. Version 1.0.0, 2026-12-27, MIT license.
+Read MANUSCRIPT.pdf or MANUSCRIPT.md for the proofs. The TeX source uses Times New Roman and Arial and compiles with XeLaTeX. SHA256SUMS.txt covers the seven other files. CITATION.cff supplies citation details. Version 1.0.1, 2026-12-30, MIT license.
 
 ## Disclosure
 
